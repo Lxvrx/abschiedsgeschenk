@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ein kleiner Gruß für dich</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <main class="page">
+    <div class="stars">✦　 ˚　✧　　☾　 ✦　˚</div>
+
+    <header>
+      <p class="eyebrow">EINE ERINNERUNG AN UNSERE GEMEINSAME ZEIT</p>
+      <h1>Ein kleiner Gruß<br>für dich</h1>
+      <div class="moon">☾</div>
+      <p class="subtitle">Manche Begegnungen bleiben im Herzen.</p>
+    </header>
+
+    <section class="personal">
+      <p class="greeting">Für dich von Herzen</p>
+      <h2 id="name">Liebe Michaela</h2>
+      <div class="zodiac" id="zodiac">♋ Krebs</div>
+
+      <div class="divider">✧　✦　✧</div>
+
+      <h3>Dein Sternzeichen</h3>
+      <p id="description" class="description"></p>
+
+      <div class="divider">✧　✦　✧</div>
+
+      <h3>Ein paar Worte von mir</h3>
+      <p id="message" class="message"></p>
+
+      <p class="closing">
+        Schön, dass sich unsere Wege gekreuzt haben. ❤️
+      </p>
+    </section>
+
+    <footer>
+      <p>Mit Liebe und den besten Wünschen für deinen weiteren Weg.</p>
+      <div>✦ ✧ ☾ ✧ ✦</div>
+    </footer>
+  </main>
+
+  <nav class="actions">
+    <button onclick="savePDF()">Als PDF speichern</button>
+    <button onclick="saveImage()">Als Bild speichern</button>
+  </nav>
+
+</body>
+</html>

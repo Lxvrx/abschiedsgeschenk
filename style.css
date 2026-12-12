@@ -1,0 +1,177 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #080f24;
+  color: #f5ead7;
+  font-family: 'Montserrat', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+}
+
+.page {
+  position: relative;
+  width: 100%;
+  max-width: 650px;
+  min-height: 820px;
+  padding: 65px 55px;
+  text-align: center;
+  overflow: hidden;
+  border: 1px solid #b99a61;
+  background:
+    radial-gradient(circle at 50% 10%, #273354 0%, transparent 40%),
+    linear-gradient(160deg, #101b38, #080f24 75%);
+  box-shadow: 0 0 45px rgba(0, 0, 0, 0.45);
+}
+
+.stars {
+  color: #d7bd85;
+  letter-spacing: 12px;
+  font-size: 19px;
+  margin-bottom: 35px;
+}
+
+.eyebrow {
+  color: #d7bd85;
+  font-size: 10px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 58px;
+  font-weight: 400;
+  line-height: 1.05;
+  margin: 0 0 15px;
+  color: #f6e8cb;
+}
+
+.subtitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 23px;
+  font-style: italic;
+  color: #d7bd85;
+  margin-bottom: 35px;
+}
+
+.divider {
+  width: 90px;
+  height: 1px;
+  background: #b99a61;
+  margin: 30px auto;
+}
+
+.moon {
+  font-size: 34px;
+  color: #d7bd85;
+  margin: 20px 0;
+}
+
+.zodiac {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 29px;
+  color: #e6cf9e;
+  margin: 15px 0;
+}
+
+.description {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  line-height: 1.6;
+  color: #eee3d1;
+  margin: 20px 0 35px;
+}
+
+.message-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  color: #d7bd85;
+  margin-bottom: 15px;
+}
+
+.message {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  line-height: 1.65;
+  color: #f5ead7;
+  white-space: pre-line;
+}
+
+.footer {
+  margin-top: 45px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-style: italic;
+  color: #d7bd85;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+button {
+  background: transparent;
+  color: #e6cf9e;
+  border: 1px solid #b99a61;
+  padding: 12px 20px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #b99a61;
+  color: #080f24;
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding: 45px 25px;
+    min-height: auto;
+  }
+
+  h1 {
+    font-size: 46px;
+  }
+
+  .description,
+  .message {
+    font-size: 19px;
+  }
+}
+
+@media print {
+  body {
+    background: white;
+    padding: 0;
+  }
+
+  .page {
+    box-shadow: none;
+    max-width: none;
+    min-height: 100vh;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .buttons {
+    display: none;
+  }
+}
