@@ -3,7 +3,8 @@
 // Die Namen entsprechen den Dateinamen und den bisherigen QR-Codes.
 const ids = ['michaela', 'angelika', 'ina', 'maggie', 'anke',
              'nadine', 'natalia', 'sinka', 'steffi', 'jeannette'];
-const id = (new URLSearchParams(location.search).get('id') || 'maggie').trim().toLowerCase();
+const parameter = (new URLSearchParams(location.search).get('id') || 'maggie').trim().toLowerCase();
+const id = parameter === 'jeanette' ? 'jeannette' : parameter;
 const element = key => document.getElementById(key);
 const info = element('info');
 const hinweis = element('hinweis');
@@ -15,7 +16,8 @@ if (ids.includes(id)) {
 }
 
 function zeigeKarte(id) {
-  const name = id[0].toUpperCase() + id.slice(1);
+  const name = id === 'jeannette' ? 'Jeanette' : id[0].toUpperCase() + id.slice(1);
+  const version = id === 'jeannette' ? '?v=25' : '';
   const bild = element('karte');
   document.title = bild.alt = 'Eine Sternenkarte für ' + name;
   bild.onload = () => {
@@ -24,9 +26,9 @@ function zeigeKarte(id) {
   };
   bild.onerror = () => {
     bild.onerror = () => { info.textContent = 'Bitte öffne die PDF unten.'; };
-    bild.src = 'bilder/' + id + '.png';
+    bild.src = 'bilder/' + id + '.png' + version;
   };
-  bild.src = 'bilder/' + id + '.svg';
+  bild.src = 'bilder/' + id + '.svg' + version;
 
   const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) ||
     (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
@@ -34,8 +36,8 @@ function zeigeKarte(id) {
   hinweis.textContent = ios
     ? 'Im Teilen-Menü „Bild sichern“ oder „In Dateien sichern“ wählen.'
     : 'Deine Karte wird im Download-Ordner gespeichert.';
-  einrichten('png', 'bilder/' + id + '.png', name, 'image/png', ios);
-  einrichten('pdf', 'pdf/' + id + '.pdf', name, 'application/pdf', ios);
+  einrichten('png', 'bilder/' + id + '.png' + version, name, 'image/png', ios);
+  einrichten('pdf', 'pdf/' + id + '.pdf' + version, name, 'application/pdf', ios);
 }
 
 async function einrichten(typ, pfad, name, mime, ios) {
