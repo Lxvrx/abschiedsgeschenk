@@ -5,18 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
   <title>Eine Sternenkarte für dich</title>
-  <link rel="stylesheet" href="style.css?v=mond15">
-  <script defer src="script.js?v=mond15"></script>
+  <link rel="stylesheet" href="style.css?v=teilen23">
+  <script defer src="script.js?v=teilen23">
+      </script>
 </head>
 <body>
   <main>
-    <p id="info" role="status">Die Abschiedskarte wird geladen …</p>
+    <p id="info" role="status">Die Sternenkarte wird geladen …</p>
     <noscript>Bitte aktiviere JavaScript, um die Karte zu öffnen.</noscript>
     <img hidden id="karte" alt="">
-    <nav hidden aria-label="Karte speichern">
-      <a id="pdf">PDF speichern</a>
-      <a id="png">Bild speichern</a>
-    </nav>
+    <section hidden id="aktionen" aria-label="Karte speichern">
+      <nav aria-label="Speicherformat">
+        <a id="png">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M4 19l5-5 3 3 5-6 4 5"/></svg>
+          Als Bild speichern
+        </a>
+        <a id="pdf">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 2h8l5 5v15H5V2h1m8 0v5h5m-7 3v8m-3-3 3 3 3-3"/></svg>
+          Als PDF speichern
+        </a>
+      </nav>
+      <div id="status-png" role="status"></div><div id="status-pdf" role="status"></div>
+      <div id="hinweis" role="status"></div>
+    </section>
   </main>
 </body>
 </html>
