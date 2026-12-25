@@ -13,3 +13,8 @@ svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.6;stroke
 @media(max-width:540px){nav{grid-template-columns:1fr}}
 nav a[aria-disabled=true]{opacity:.65;cursor:progress}
 [id^=status-]{font:15px/1.5 system-ui,sans-serif}
+
+#karte{display:block;width:100%;max-width:100%;height:auto;margin-inline:auto}
+#aktionen{width:100%;text-align:center}
+nav{width:100%;max-width:530px;margin-inline:auto;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:540px){nav{max-width:320px;grid-template-columns:minmax(0,1fr)}}
